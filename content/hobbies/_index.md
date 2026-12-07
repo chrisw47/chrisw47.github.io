@@ -1,4 +1,4 @@
 ---
 title: "Hobbies"
-description: "This section will be populated soon."
+description: "Things I enjoy outside of research, sorted by category."
 ---

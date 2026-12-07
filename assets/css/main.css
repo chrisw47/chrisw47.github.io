@@ -487,6 +487,26 @@ footer a:hover {
 }
 
 /* ─── KaTeX overrides ────────────────────────────────────────────────────── */
+/* Photo gallery (hobbies/photography) */
+.photo-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+.photo { margin: 0; }
+.photo img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+.photo figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
 .katex { font-size: 1.05em; }
 .katex-display { overflow-x: auto; padding: 0.5rem 0; }
 
