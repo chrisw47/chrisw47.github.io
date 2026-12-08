@@ -23,7 +23,9 @@
       <a href="{{ .src }}" target="_blank" rel="noopener">
         <img src="{{ .src }}" alt="{{ or .alt .caption }}" loading="lazy">
       </a>
-      {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+      {{ if or .caption .date }}
+      <figcaption>{{ with .caption }}{{ . }}{{ end }}{{ with .date }} <em>{{ . }}</em>{{ end }}</figcaption>
+      {{ end }}
     </figure>
     {{ end }}
   </div>
