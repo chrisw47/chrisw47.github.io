@@ -6,28 +6,104 @@
     <description>Recent content on Chris Wang</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 15 Mar 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Hello World</title>
-      <link>http://localhost:1313/projects/hello-world/</link>
-      <pubDate>Sun, 15 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/projects/hello-world/</guid>
-      <description>&lt;p&gt;This is a sample project post. Replace this with a write-up of something you built.&lt;/p&gt;&#xA;&lt;h2 id=&#34;math-rendering&#34;&gt;Math rendering&lt;/h2&gt;&#xA;&lt;p&gt;Inline math works with single dollar signs: the Euler identity is $e^{i\pi} + 1 = 0$.&lt;/p&gt;&#xA;&lt;p&gt;Display math uses double dollar signs:&lt;/p&gt;&#xA;&lt;p&gt;$$&#xA;\int_{-\infty}^{\infty} e^{-x^2} , dx = \sqrt{\pi}&#xA;$$&lt;/p&gt;&#xA;&lt;p&gt;You can also write block equations like:&lt;/p&gt;&#xA;&lt;p&gt;$$&#xA;\nabla \cdot \mathbf{E} = \frac{\rho}{\varepsilon_0}&#xA;$$&lt;/p&gt;&#xA;&lt;h2 id=&#34;code-blocks&#34;&gt;Code blocks&lt;/h2&gt;&#xA;&lt;p&gt;Code is syntax-highlighted automatically:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#ff79c6&#34;&gt;import&lt;/span&gt; numpy &lt;span style=&#34;color:#ff79c6&#34;&gt;as&lt;/span&gt; np&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#ff79c6&#34;&gt;def&lt;/span&gt; &lt;span style=&#34;color:#50fa7b&#34;&gt;softmax&lt;/span&gt;(x):&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    e_x &lt;span style=&#34;color:#ff79c6&#34;&gt;=&lt;/span&gt; np&lt;span style=&#34;color:#ff79c6&#34;&gt;.&lt;/span&gt;exp(x &lt;span style=&#34;color:#ff79c6&#34;&gt;-&lt;/span&gt; np&lt;span style=&#34;color:#ff79c6&#34;&gt;.&lt;/span&gt;max(x))&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#ff79c6&#34;&gt;return&lt;/span&gt; e_x &lt;span style=&#34;color:#ff79c6&#34;&gt;/&lt;/span&gt; e_x&lt;span style=&#34;color:#ff79c6&#34;&gt;.&lt;/span&gt;sum()&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;writing-new-posts&#34;&gt;Writing new posts&lt;/h2&gt;&#xA;&lt;p&gt;To create a new post, add a &lt;code&gt;.md&lt;/code&gt; file to &lt;code&gt;content/projects/&lt;/code&gt; with this frontmatter:&lt;/p&gt;</description>
+      <title>Covariant and Contravariant Vectors</title>
+      <link>http://localhost:1313/scribbles/covariant-and-contravariant-vectors/</link>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/scribbles/covariant-and-contravariant-vectors/</guid>
+      <description>&lt;p&gt;I keep on forgetting exactly how contravariant and covariant vectors transform, so I felt the need to derive stuff.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/files/scribbles/covariant-and-contravariant-vectors/contravariance.pdf&#34;&gt;Derivation (PDF)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Some Calc II Review Questions</title>
+      <link>http://localhost:1313/scribbles/calc-ii-review/</link>
+      <pubDate>Wed, 03 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/scribbles/calc-ii-review/</guid>
+      <description>&lt;p&gt;Partly out of boredom, I wrote a list of review questions that one can try out after completing Calc II (or AP Calculus BC), where I take an application-centric method to motivate the importance of certain concepts. My favorite question in the set is the last one, where, in a number of steps, the problem-solver derives higher-order corrections to the standard pendulum period equation.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/files/scribbles/calc-ii-review/Calc_II_review_questions.pdf&#34;&gt;Questions&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/files/scribbles/calc-ii-review/Calc_II_review_solutions.pdf&#34;&gt;Solutions&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Calculus III / Vector Calculus and Linear Algebra Notes (WIP)</title>
+      <link>http://localhost:1313/projects/vec-calc-linalg-notes/</link>
+      <pubDate>Mon, 22 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/vec-calc-linalg-notes/</guid>
+      <description>&lt;p&gt;An ongoing project of mine is to write a relatively comprehensive set of notes covering Calculus III / Vector Calculus and Linear Algebra. In my opinion, most more advanced topics in physics or math can be derived from these subjects (and maybe a pinch of abstract algebra).&lt;/p&gt;&#xA;&lt;p&gt;This document is a work in progress. I plan to upload a new version here whenever I make edits to the source.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/files/projects/vec-calc-linalg-notes/vc.pdf&#34;&gt;Notes (PDF)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>The Euler-Lagrange Equations: An Action-Packed Tango to Unravel the Elegance of Lagrangian Mechanics</title>
+      <link>http://localhost:1313/projects/ssp-ta-talk/</link>
+      <pubDate>Tue, 15 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/ssp-ta-talk/</guid>
+      <description>&lt;p&gt;I gave this talk to students while serving as a TA/RM for Summer Science Program Astro 2025 at NMSU, spanning 90 minutes and supplemented with live activities to engage students with the new concepts. It motivates the Lagrangian picture of mechanics as an alternative to Newton&amp;rsquo;s forces, one built instead on energy and conservation laws, and walks through the calculus of variations to derive the Euler-Lagrange equations from the principle of least action.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Developing and Characterizing a Maximum Entropy Model to Analyze Memory and Prediction in Cultured Cortical Neurons</title>
+      <link>http://localhost:1313/projects/physics-senior-thesis/</link>
+      <pubDate>Wed, 07 May 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/physics-senior-thesis/</guid>
+      <description>&lt;p&gt;This is my senior thesis in Physics and Astronomy at Pomona College, advised by Professor Sarah Marzen, with additional guidance from Professors Jorge Moreno and Thomas Moore. The thesis develops a Maximum Entropy model, built on principles from statistical mechanics and information theory, to infer correlations between neurons and characterize how cultured cortical neurons store memory of their environment and predict its future. The model performed well at short timescales but showed limited predictive capability further out. This same modeling approach became the basis for the &lt;a href=&#34;http://localhost:1313/research/maxent-sensor-bias-variance/&#34;&gt;bias-variance and confusion-matrix framework&lt;/a&gt; I later developed with Professor Marzen&amp;rsquo;s lab.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Mathematical Supplement For First-Year Physicists</title>
+      <link>http://localhost:1313/projects/math-senior-thesis/</link>
+      <pubDate>Fri, 18 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/math-senior-thesis/</guid>
+      <description>&lt;p&gt;This is my senior thesis in Mathematics at Pomona College, advised by Professor Edray Goins. Motivated by a gap identified by the American Institute of Physics TEAM-UP task force, the thesis develops a set of multimodal (written and animated) mathematical supplement modules meant to complement the first-year physics sequence. Three of these modules were piloted during the quantum mechanics unit of Physics 70, and the thesis analyzes student responses to evaluate how well each component supported learning, closing with recommendations for extending the supplements across the introductory physics curriculum.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Compilation of Problems to Unrust My Brain</title>
+      <link>http://localhost:1313/scribbles/unrusting/</link>
+      <pubDate>Tue, 04 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/scribbles/unrusting/</guid>
+      <description>&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/files/scribbles/unrusting/unrusting.pdf&#34;&gt;Unrusting My Brain (PDF)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>The Shortest Path Between Two Points Isn&#39;t Always a Line</title>
+      <link>http://localhost:1313/scribbles/great-circle-geodesic/</link>
+      <pubDate>Wed, 20 Dec 2023 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/scribbles/great-circle-geodesic/</guid>
+      <description>&lt;p&gt;We&amp;rsquo;re taught early on that the shortest path between two points is a straight line, but this only holds in flat, Euclidean space. This document develops the calculus of variations and the Euler-Lagrange equations as a general tool for finding shortest paths (geodesics) in an arbitrary space, then applies the result in spherical coordinates to show that the geodesics on a sphere are great circles.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/files/scribbles/great-circle-geodesic/great_circle.pdf&#34;&gt;Notes (PDF)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>A Taste of Single Variable Calculus</title>
+      <link>http://localhost:1313/projects/calc-bc-guide/</link>
+      <pubDate>Sun, 20 Nov 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/calc-bc-guide/</guid>
+      <description>&lt;p&gt;This is a compilation of notes I took during Calc BC in my last year of high school. I typesetted them while stuck in quarantine during my freshman winter, and edits were last officially made Nov 20, 2022. I am working towards a revamp of the document to make it more accessible and useful for people who want to learn calculus.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/files/projects/calc-bc-guide/A_Taste_of_Single_Variable_Calculus.pdf&#34;&gt;Notes (PDF)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Analyzing an organism&#39;s sensors using Maximum Entropy models with bias, variance, and confusion matrices</title>
+      <link>http://localhost:1313/research/aps-talk-2025/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/research/aps-talk-2025/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Analyzing an organism&#39;s sensors using Maximum Entropy models with bias, variance, and confusion matrices</title>
+      <link>http://localhost:1313/research/maa-socalnv-poster-2026/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/research/maa-socalnv-poster-2026/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Analyzing an organism’s sensors using Maximum Entropy models with bias, variance, and confusion matrices</title>
+      <link>http://localhost:1313/research/maxent-sensor-bias-variance/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/research/maxent-sensor-bias-variance/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Applying Maximum Entropy Models to Organism Sensors</title>
+      <link>http://localhost:1313/research/mathfest-talk-2026/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/research/mathfest-talk-2026/</guid>
+      <description></description>
     </item>
     <item>
       <title>Contact</title>
       <link>http://localhost:1313/contact/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/contact/</guid>
-      <description>&lt;p&gt;The best way to reach me is by email.&lt;/p&gt;&#xA;&lt;ul class=&#34;contact-links&#34;&gt;&#xA;  &lt;li&gt;&#xA;    &lt;span class=&#34;contact-label&#34;&gt;Email&lt;/span&gt;&#xA;    &lt;a href=&#34;mailto:you@example.com&#34;&gt;you@example.com&lt;/a&gt;&#xA;  &lt;/li&gt;&#xA;  &lt;li&gt;&#xA;    &lt;span class=&#34;contact-label&#34;&gt;GitHub&lt;/span&gt;&#xA;    &lt;a href=&#34;https://github.com/chrisw47&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;github.com/chrisw47&lt;/a&gt;&#xA;  &lt;/li&gt;&#xA;  &lt;li&gt;&#xA;    &lt;span class=&#34;contact-label&#34;&gt;LinkedIn&lt;/span&gt;&#xA;    &lt;a href=&#34;https://linkedin.com/in/yourhandle&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;linkedin.com/in/yourhandle&lt;/a&gt;&#xA;  &lt;/li&gt;&#xA;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Example Paper Title</title>
-      <link>http://localhost:1313/research/example-paper/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/research/example-paper/</guid>
-      <description></description>
+      <description>&lt;p&gt;For direct communication, please reach me at my institution-affiliated Pomona email.&lt;/p&gt;&#xA;&lt;ul class=&#34;contact-links&#34;&gt;&#xA;  &lt;li&gt;&#xA;    &lt;span class=&#34;contact-label&#34;&gt;Institutional Email&lt;/span&gt;&#xA;    &lt;a href=&#34;mailto:cywb2021@mymail.pomona.edu&#34;&gt;cywb2021@mymail.pomona.edu&lt;/a&gt;&#xA;  &lt;/li&gt;&#xA;  &lt;li&gt;&#xA;    &lt;span class=&#34;contact-label&#34;&gt;GitHub&lt;/span&gt;&#xA;    &lt;a href=&#34;https://github.com/chrisw47&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;github.com/chrisw47&lt;/a&gt;&#xA;  &lt;/li&gt;&#xA;  &lt;li&gt;&#xA;    &lt;span class=&#34;contact-label&#34;&gt;LinkedIn&lt;/span&gt;&#xA;    &lt;a href=&#34;https://www.linkedin.com/in/chris-wang-314pi/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;linkedin.com/in/chris-wang-314pi/&lt;/a&gt;&#xA;  &lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

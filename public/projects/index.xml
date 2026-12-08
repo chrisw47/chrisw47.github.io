@@ -6,14 +6,41 @@
     <description>Recent content in Projects on Chris Wang</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 15 Mar 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/projects/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Hello World</title>
-      <link>http://localhost:1313/projects/hello-world/</link>
-      <pubDate>Sun, 15 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/projects/hello-world/</guid>
-      <description>&lt;p&gt;This is a sample project post. Replace this with a write-up of something you built.&lt;/p&gt;&#xA;&lt;h2 id=&#34;math-rendering&#34;&gt;Math rendering&lt;/h2&gt;&#xA;&lt;p&gt;Inline math works with single dollar signs: the Euler identity is $e^{i\pi} + 1 = 0$.&lt;/p&gt;&#xA;&lt;p&gt;Display math uses double dollar signs:&lt;/p&gt;&#xA;&lt;p&gt;$$&#xA;\int_{-\infty}^{\infty} e^{-x^2} , dx = \sqrt{\pi}&#xA;$$&lt;/p&gt;&#xA;&lt;p&gt;You can also write block equations like:&lt;/p&gt;&#xA;&lt;p&gt;$$&#xA;\nabla \cdot \mathbf{E} = \frac{\rho}{\varepsilon_0}&#xA;$$&lt;/p&gt;&#xA;&lt;h2 id=&#34;code-blocks&#34;&gt;Code blocks&lt;/h2&gt;&#xA;&lt;p&gt;Code is syntax-highlighted automatically:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#ff79c6&#34;&gt;import&lt;/span&gt; numpy &lt;span style=&#34;color:#ff79c6&#34;&gt;as&lt;/span&gt; np&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#ff79c6&#34;&gt;def&lt;/span&gt; &lt;span style=&#34;color:#50fa7b&#34;&gt;softmax&lt;/span&gt;(x):&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    e_x &lt;span style=&#34;color:#ff79c6&#34;&gt;=&lt;/span&gt; np&lt;span style=&#34;color:#ff79c6&#34;&gt;.&lt;/span&gt;exp(x &lt;span style=&#34;color:#ff79c6&#34;&gt;-&lt;/span&gt; np&lt;span style=&#34;color:#ff79c6&#34;&gt;.&lt;/span&gt;max(x))&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#ff79c6&#34;&gt;return&lt;/span&gt; e_x &lt;span style=&#34;color:#ff79c6&#34;&gt;/&lt;/span&gt; e_x&lt;span style=&#34;color:#ff79c6&#34;&gt;.&lt;/span&gt;sum()&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;writing-new-posts&#34;&gt;Writing new posts&lt;/h2&gt;&#xA;&lt;p&gt;To create a new post, add a &lt;code&gt;.md&lt;/code&gt; file to &lt;code&gt;content/projects/&lt;/code&gt; with this frontmatter:&lt;/p&gt;</description>
+      <title>Calculus III / Vector Calculus and Linear Algebra Notes (WIP)</title>
+      <link>http://localhost:1313/projects/vec-calc-linalg-notes/</link>
+      <pubDate>Mon, 22 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/vec-calc-linalg-notes/</guid>
+      <description>&lt;p&gt;An ongoing project of mine is to write a relatively comprehensive set of notes covering Calculus III / Vector Calculus and Linear Algebra. In my opinion, most more advanced topics in physics or math can be derived from these subjects (and maybe a pinch of abstract algebra).&lt;/p&gt;&#xA;&lt;p&gt;This document is a work in progress. I plan to upload a new version here whenever I make edits to the source.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/files/projects/vec-calc-linalg-notes/vc.pdf&#34;&gt;Notes (PDF)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>The Euler-Lagrange Equations: An Action-Packed Tango to Unravel the Elegance of Lagrangian Mechanics</title>
+      <link>http://localhost:1313/projects/ssp-ta-talk/</link>
+      <pubDate>Tue, 15 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/ssp-ta-talk/</guid>
+      <description>&lt;p&gt;I gave this talk to students while serving as a TA/RM for Summer Science Program Astro 2025 at NMSU, spanning 90 minutes and supplemented with live activities to engage students with the new concepts. It motivates the Lagrangian picture of mechanics as an alternative to Newton&amp;rsquo;s forces, one built instead on energy and conservation laws, and walks through the calculus of variations to derive the Euler-Lagrange equations from the principle of least action.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Developing and Characterizing a Maximum Entropy Model to Analyze Memory and Prediction in Cultured Cortical Neurons</title>
+      <link>http://localhost:1313/projects/physics-senior-thesis/</link>
+      <pubDate>Wed, 07 May 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/physics-senior-thesis/</guid>
+      <description>&lt;p&gt;This is my senior thesis in Physics and Astronomy at Pomona College, advised by Professor Sarah Marzen, with additional guidance from Professors Jorge Moreno and Thomas Moore. The thesis develops a Maximum Entropy model, built on principles from statistical mechanics and information theory, to infer correlations between neurons and characterize how cultured cortical neurons store memory of their environment and predict its future. The model performed well at short timescales but showed limited predictive capability further out. This same modeling approach became the basis for the &lt;a href=&#34;http://localhost:1313/research/maxent-sensor-bias-variance/&#34;&gt;bias-variance and confusion-matrix framework&lt;/a&gt; I later developed with Professor Marzen&amp;rsquo;s lab.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Mathematical Supplement For First-Year Physicists</title>
+      <link>http://localhost:1313/projects/math-senior-thesis/</link>
+      <pubDate>Fri, 18 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/math-senior-thesis/</guid>
+      <description>&lt;p&gt;This is my senior thesis in Mathematics at Pomona College, advised by Professor Edray Goins. Motivated by a gap identified by the American Institute of Physics TEAM-UP task force, the thesis develops a set of multimodal (written and animated) mathematical supplement modules meant to complement the first-year physics sequence. Three of these modules were piloted during the quantum mechanics unit of Physics 70, and the thesis analyzes student responses to evaluate how well each component supported learning, closing with recommendations for extending the supplements across the introductory physics curriculum.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Taste of Single Variable Calculus</title>
+      <link>http://localhost:1313/projects/calc-bc-guide/</link>
+      <pubDate>Sun, 20 Nov 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/calc-bc-guide/</guid>
+      <description>&lt;p&gt;This is a compilation of notes I took during Calc BC in my last year of high school. I typesetted them while stuck in quarantine during my freshman winter, and edits were last officially made Nov 20, 2022. I am working towards a revamp of the document to make it more accessible and useful for people who want to learn calculus.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/files/projects/calc-bc-guide/A_Taste_of_Single_Variable_Calculus.pdf&#34;&gt;Notes (PDF)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

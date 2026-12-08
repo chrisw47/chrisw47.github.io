@@ -6,6 +6,7 @@ weight: 1
 # and add an entry below. `src` starts with /images/...
 photos:
   - src: "/images/hobbies/photography/yosemite-tunnel-view.jpg"
-    caption: "Tunnel View, Yosemite National Park."
-    alt: "Sepia view of Yosemite Valley from Tunnel View, with El Capitan on the left, Half Dome in the distance, and a forest on the valley floor."
+    caption: "Tunnel View, Yosemite National Park. October 2024."
+  - src: "/images/hobbies/photography/mountain.jpg"
+    caption: "Mountains near Tunnel View, Yosemite National Park. October 2024."
 ---

@@ -8,10 +8,31 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/research/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Example Paper Title</title>
-      <link>http://localhost:1313/research/example-paper/</link>
+      <title>Analyzing an organism&#39;s sensors using Maximum Entropy models with bias, variance, and confusion matrices</title>
+      <link>http://localhost:1313/research/aps-talk-2025/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/research/example-paper/</guid>
+      <guid>http://localhost:1313/research/aps-talk-2025/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Analyzing an organism&#39;s sensors using Maximum Entropy models with bias, variance, and confusion matrices</title>
+      <link>http://localhost:1313/research/maa-socalnv-poster-2026/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/research/maa-socalnv-poster-2026/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Analyzing an organism’s sensors using Maximum Entropy models with bias, variance, and confusion matrices</title>
+      <link>http://localhost:1313/research/maxent-sensor-bias-variance/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/research/maxent-sensor-bias-variance/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Applying Maximum Entropy Models to Organism Sensors</title>
+      <link>http://localhost:1313/research/mathfest-talk-2026/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/research/mathfest-talk-2026/</guid>
       <description></description>
     </item>
   </channel>
