@@ -6,4 +6,6 @@ description: "A short set of worked problems just to make sure my brain still wo
 tags: ["math", "physics", "notes"]
 ---
 
+Random stub.
+
 - [Unrusting My Brain (PDF)](/files/scribbles/unrusting/unrusting.pdf)
